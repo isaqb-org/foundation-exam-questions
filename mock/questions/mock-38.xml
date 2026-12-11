@@ -11,7 +11,7 @@
 
   <stem>
     <text xml:lang="de">Sie versuchen, Ihre Architektur qualitativ zu analysieren. Was sind die zutreffendsten Anzeichen für architektonische Problembereiche?</text>
-    <text xml:lang="en">You try to analyze your architecture quantitatively. Which are the most appropriate indicators for architectural problem areas?</text>
+    <text xml:lang="en">You try to analyze your architecture qualitatively. Which are the most appropriate indicators for architectural problem areas?</text>
     <text xml:lang="zh">您正在对软件架构进行定性分析。以下哪些指标最能表明架构中存在的问题区域？</text>
   </stem>
 

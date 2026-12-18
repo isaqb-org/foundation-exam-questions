@@ -120,12 +120,12 @@
               pkgs.libreoffice
             ];
             buildPhase = ''
-              soffice --headless --convert-to pdf:writer_pdf_Export --outdir . examination-rules-de.docx
-              soffice --headless --convert-to pdf:writer_pdf_Export --outdir . examination-rules-en.docx
-              soffice --headless --convert-to pdf:writer_pdf_Export --outdir . examination-rules-es.docx
-              soffice --headless --convert-to pdf:writer_pdf_Export --outdir . examination-rules-fr.docx
-              soffice --headless --convert-to pdf:writer_pdf_Export --outdir . examination-rules-it.docx
-              soffice --headless --convert-to pdf:writer_pdf_Export --outdir . examination-rules-pt.docx
+              soffice --headless --convert-to pdf:writer_pdf_Export --outdir . examination-rules-de.odt
+              soffice --headless --convert-to pdf:writer_pdf_Export --outdir . examination-rules-en.odt
+              soffice --headless --convert-to pdf:writer_pdf_Export --outdir . examination-rules-es.odt
+              soffice --headless --convert-to pdf:writer_pdf_Export --outdir . examination-rules-fr.odt
+              soffice --headless --convert-to pdf:writer_pdf_Export --outdir . examination-rules-it.odt
+              soffice --headless --convert-to pdf:writer_pdf_Export --outdir . examination-rules-pt.odt
               soffice --headless --convert-to pdf:impress_pdf_Export --outdir . Examination-Guide-EN.odp
             '';
             installPhase = ''

@@ -1,0 +1,325 @@
+\documentclass[10pt,a4paper]{article}
+
+\input{examination-rules-preamble}
+
+\usepackage[italian]{babel}
+
+\fancyfoot[L]{© iSAQB e.V.}
+\fancyfoot[C]{Versione 2020.2-IT (29 novembre 2021)}
+\fancyfoot[R]{Pagina \thepage{} di \pageref{LastPage}}
+\fancyhead[R]{\includegraphics[width=2cm]{isaqb-logo-plain}}
+
+\begin{document}
+\pagestyle{fancy}
+
+\begin{titlepage}
+  \begin{center}
+   {\huge\bfseries Regole d’esame ed esempi
+
+     iSAQB\registered{} Certified Professional for\\ Software Architecture\\[2ex]
+     
+     Foundation Level (CPSA-F\registered{})}
+
+  \bigskip
+  
+  {\large International Software Architecture Qualification Board e.V.}
+
+  \bigskip
+  \bigskip
+
+    \includegraphics[width=\textwidth]{isaqb-logo}
+  
+  \bigskip
+\end{center}
+
+\bigskip
+\bigskip
+
+{\large
+\begin{tabular}{ll}
+  Version:	&  2020.2-IT\\
+  Datum:	& 2021-11-29\\
+  Verteilung:	& publica\\
+  Status:	& rilasciato
+\end{tabular}
+}
+
+\end{titlepage}
+
+\textbf{© (Copyright), International Software Architecture Qualification Board e.V. (iSAQB® e.V.) 2021}
+
+Sottolineiamo che, in linea di principio, queste regole d’esame sono
+protette dal diritto d'autore. L'International Software Architecture
+Qualification Board e.V. (iSAQB® e.V.) ha diritto esclusivo su questo
+copyright.
+
+L'abbreviazione ``e.V.'' fa parte del nome ufficiale dell'iSAQB e sta
+per "eingetragener Verein" (associazione registrata), che descrive il
+suo status di persona giuridica secondo la legge tedesca. Per motivi
+di semplicità, iSAQB e. V. d'ora in poi sarà indicato come iSAQB senza
+l'uso di tale abbreviazione.
+
+\section*{Regole d’esame}
+
+L'esame consiste in circa 40 domande a risposta multipla. Per
+rispondere c'è un massimo di 75 minuti per i madrelingua e 90 minuti
+per i non madrelingua (è possibile terminare anticipatamente).
+
+In base alla difficoltà, alle domande sono assegnati da 1 a 2
+punti. Il punteggio di volta in volta raggiungibile per ciascuna
+domanda è visibile nell'intestazione della domanda. Si applica il
+seguente principio: a risposta giusta corrisponde un punteggio
+positivo, a risposta sbagliata corrisponde una penalità, tuttavia
+solamente in riferimento alla corrispondente domanda; i punti negativi
+non vengono applicati ad altre domande o al risultato complessivo. I
+dettagli della valutazione vengono spiegati nella sezione “Tipi di
+domande” più avanti nel documento.
+
+Per superare l'esame, deve essere raggiunto un punteggio pari al
+60% del punteggio complessivo del questionario d’esame.
+
+Durante l'esame non è consentito l’utilizzo di alcun ausilio
+(documenti del corso, libri, telefono ecc.). Fogli aggiuntivi rispetto
+al questionario d’esame ufficiale o fogli d'appunti vanno lasciati in
+aula al momento dell'uscita.
+
+Durante l'esame non è possibile uscire dall'aula.
+
+\subsection*{Notifica dei risultati e eventuale ripetizione degli esami}
+
+la notifica relativa al risultato dell'esame, in particolare l'invio
+del certificato, avviene per iscritto da parte dell'autorità di
+certificazione, presso l'indirizzo del partecipante.
+
+Requisito per l'invio del certificato è la ricezione dell'evidenza di
+pagamento dell'esame all'autorità di certificazione.
+
+L'esame può essere ripetuto più volte senza tempi di attesa.
+
+\newpage
+\section*{Tipi di domande}
+
+\subsection*{Domande a risposta singola (Domande A – ``Selezione'')}
+
+Per ciascuna domanda, dall'elenco di possibili risposte scegliere
+\emph{l'unica risposta corretta}. Tale risposta va barrata con una
+crocetta. In base al tipo di quesito (scelta positiva o negativa) va
+selezionata \emph{l'unica risposta giusta} o \emph{l'unica sbagliata}. Esiste una
+sola risposta corretta.
+
+Il punteggio indicato si ottiene se si contrassegna la risposta
+corretta. Se non si appone la crocetta su alcuna risposta, o su più
+risposte o sull'alternativa non corretta, alla domanda vengono
+assegnati 0 punti. In base al grado di difficoltà, il punteggio
+assegnato alla domanda può essere di 1 o 2 punti.
+
+\bigskip
+
+\solutionstrue
+
+\begin{examQuestionStem}{A}{2}{punti}
+  Quale presidente degli Stati Uniti fu assassinato nel 1963?
+\end{examQuestionStem}
+
+\examQuestionInstructions{Domanda A: Selezionare una risposta.}
+
+\begin{examAQuestion}
+\examQuestionAItem{a}{Abraham Lincoln}{\examNo}
+\examQuestionAItem{b}{Harry S. Truman}{\examNo}
+\examQuestionAItem{c}{John F. Kennedy}{\examYes}
+\end{examAQuestion}
+{\footnotesize La selezione di cui sopra viene valutata con 2 punti, poiché è stata apposta una crocetta sulla risposta esatta.}
+
+\begin{examAQuestion}
+\examQuestionAItem{a}{Abraham Lincoln}{\examNo}
+\examQuestionAItem{b}{Harry S. Truman}{\examNo}
+\examQuestionAItem{c}{John F. Kennedy}{\examNo}
+\end{examAQuestion}
+{\footnotesize La selezione di cui sopra viene valutata con 0 punti, poiché non è stata apposta alcuna crocetta.}
+
+\begin{examAQuestion}
+\examQuestionAItem{a}{Abraham Lincoln}{\examYes}
+\examQuestionAItem{b}{Harry S. Truman}{\examNo}
+\examQuestionAItem{c}{John F. Kennedy}{\examNo}
+\end{examAQuestion}
+{\footnotesize La selezione di cui sopra viene valutata con 0 punti, poiché è stata apposta una crocetta sulla risposta sbagliata.}
+
+\begin{examAQuestion}
+\examQuestionAItem{a}{Abraham Lincoln}{\examYes}
+\examQuestionAItem{b}{Harry S. Truman}{\examNo}
+\examQuestionAItem{c}{John F. Kennedy}{\examYes}
+\end{examAQuestion}
+{\footnotesize La selezione di cui sopra viene valutata con 0 punti, poiché sono state apposte più crocette.}
+
+\newpage
+
+\subsection*{Domande a scelta multipla (domande P – ``Pick-from-many'')}
+
+Per ciascuna domanda, dall'elenco di possibili risposte scegliere il
+numero di risposte corrette indicato nel testo. Per quanto riguarda le
+domande P, si tratta parzialmente di valutazioni. In qualità di
+architetti con esperienza, dovreste essere tuttavia in grado di
+individuare le risposte più probabilmente esatte con una certa
+sicurezza. Apporre la crocetta sul numero massimo di risposte indicato
+nel testo introduttivo, come ad es. quattro, quando la domanda recita:
+``Scegliere i \textbf{quattro} temi più importanti, che.''.
+
+Per ciascuna risposta corretta, ottenete in percentuale 1/n del
+punteggio totale, ad es. in caso di tre crocette esatte, ¾ del
+punteggio.
+
+Per ogni crocetta non corretta, viene defalcato 1/n di punteggio. Se,
+in tal modo, si giunge a una valutazione complessiva negativa della
+domanda, allora vengono assegnati 0 punti. Parimenti alla domanda
+vengono assegnati 0 punti se sono state apposte più crocette di quanto
+richiesto. In base al grado di difficoltà, il punteggio assegnato alla
+domanda può essere di 1 o 2 punti.
+
+\bigskip
+
+  
+\begin{examQuestionStem}{P}{2}{punti}
+  Quali sono i due presidenti statunitensi più famosi?
+\end{examQuestionStem}
+
+\examQuestionInstructions{Domanda a risposta multipla: Scegliete tra le seguenti quattro
+  risposte le due più appropriate.}
+
+\begin{examPQuestion}
+\examQuestionPItem{a}{George Washington}{\examYes}
+\examQuestionPItem{b}{Martin van Buren}{\examNo}
+\examQuestionPItem{c}{Abraham Lincoln}{\examYes}
+\examQuestionPItem{d}{Calvin Coolidge}{\examNo}
+\end{examPQuestion}
+{\footnotesize La selezione di cui sopra viene valutata con 2 punti poiché entrambe le risposte sono corrette.}
+
+\begin{examPQuestion}
+\examQuestionPItem{a}{George Washington}{\examNo}
+\examQuestionPItem{b}{Martin van Buren}{\examNo}
+\examQuestionPItem{c}{Abraham Lincoln}{\examNo}
+\examQuestionPItem{d}{Calvin Coolidge}{\examNo}
+\end{examPQuestion}
+{\footnotesize La selezione di cui sopra viene valutata con 0 punti poiché non è stata apposta alcuna crocetta.}
+
+\begin{examPQuestion}
+\examQuestionPItem{a}{George Washington}{\examNo}
+\examQuestionPItem{b}{Martin van Buren}{\examNo}
+\examQuestionPItem{c}{Abraham Lincoln}{\examNo}
+\examQuestionPItem{d}{Calvin Coolidge}{\examYes}
+\end{examPQuestion}
+{\footnotesize La selezione di cui sopra viene valutata con 0 punti, poiché l’unica risposta fornita non è corretta.}
+
+\begin{examPQuestion}
+\examQuestionPItem{a}{George Washington}{\examYes}
+\examQuestionPItem{b}{Martin van Buren}{\examNo}
+\examQuestionPItem{c}{Abraham Lincoln}{\examNo}
+\examQuestionPItem{d}{Calvin Coolidge}{\examYes}
+\end{examPQuestion}
+{\footnotesize La selezione di cui sopra viene valutata con 0 punti, poiché una risposta è corretta e l'altra è sbagliata.}
+
+\begin{examPQuestion}
+\examQuestionPItem{a}{George Washington}{\examYes}
+\examQuestionPItem{b}{Martin van Buren}{\examYes}
+\examQuestionPItem{c}{Abraham Lincoln}{\examNo}
+\examQuestionPItem{d}{Calvin Coolidge}{\examYes}
+\end{examPQuestion}
+{\footnotesize La selezione di cui sopra viene valutata con 0 punti, poiché sono state apposte più crocette di quanto richiesto.}
+
+\newpage
+
+\subsection*{Domande a scelta alternativa (domande K – ``tipo vero/falso'')}
+
+In corrispondenza di ciascuna domanda, per ogni risposta, indicare la corretta assegnazione alle due
+alternative proposte, ad es. ``vero'' o ``falso'', ``pertinente'' o ``non pertinente''.
+
+Per ogni scelta corretta, ottenete in percentuale 1/n del punteggio,
+ad es. in caso di tre possibilità di risposta 1/3 del punteggio per
+ogni risposta corretta. Le crocette non corrette comportano una
+detrazione di 1/n di punteggio. Se, in tal modo, si giunge a una
+valutazione complessiva negativa della domanda, allora vengono
+assegnati 0 punti. In base al grado di difficoltà, il punteggio
+assegnato alla domanda può essere di 1 o 2 punti.
+
+\bigskip
+
+\begin{examQuestionStem}{K}{1}{punto}
+  Quali presidenti degli Stati Uniti sono stati assassinati?
+\end{examQuestionStem}
+
+\examQuestionInstructions{Domanda di tipo K: Abbina tutte le risposte.}
+  
+\begin{examKQuestion}
+  \examQuestionKHeader{assassinato}{non assassinato}
+  \examQuestionKItem{a}{Abraham Lincoln}{\examYes}{\examNo}
+  \examQuestionKItem{b}{George Washington}{\examNo}{\examYes}
+  \examQuestionKItem{c}{John F. Kennedy}{\examYes}{\examNo}
+\end{examKQuestion}
+{\footnotesize La selezione di cui sopra viene valutata con 1 punto poiché tutte e tre le risposte sono corrette.}
+
+\begin{examKQuestion}
+  \examQuestionKHeader{assassinato}{non assassinato}
+  \examQuestionKItem{a}{Abraham Lincoln}{\examNo}{\examNo}
+  \examQuestionKItem{b}{George Washington}{\examNo}{\examNo}
+  \examQuestionKItem{c}{John F. Kennedy}{\examNo}{\examNo}
+\end{examKQuestion}
+{\footnotesize La selezione di cui sopra viene valutata con 0 punti, poiché non è stata apposta alcuna crocetta.}
+
+\begin{examKQuestion}
+  \examQuestionKHeader{assassinato}{non assassinato}
+  \examQuestionKItem{a}{Abraham Lincoln}{\examNo}{\examYes}
+  \examQuestionKItem{b}{George Washington}{\examNo}{\examYes}
+  \examQuestionKItem{c}{John F. Kennedy}{\examYes}{\examNo}
+\end{examKQuestion}
+{\footnotesize La selezione di cui sopra viene valutata con 1/3 di punteggio, poiché due risposte sono esatte (quindi 2/3 di punteggio) e una risposta è sbagliata (quindi, la penalità è pari a 1/3 di punteggio).}
+
+\begin{examKQuestion}
+  \examQuestionKHeader{assassinato}{non assassinato}
+  \examQuestionKItem{a}{Abraham Lincoln}{\examNo}{\examYes}
+  \examQuestionKItem{b}{George Washington}{\examYes}{\examNo}
+  \examQuestionKItem{c}{John F. Kennedy}{\examYes}{\examNo}
+\end{examKQuestion}
+{\footnotesize La selezione di cui sopra viene valutata con 0 punti, poiché due risposte sono sbagliate (equivalente a una penalità di 2/3 di punteggio) e una risposta è corretta (equivalente a 1/3 di punteggio); la somma sarebbe dunque -1/3 di punteggio e quindi 0 punti secondo la regola.}
+
+\begin{examKQuestion}
+  \examQuestionKHeader{assassinato}{non assassinato}
+  \examQuestionKItem{a}{Abraham Lincoln}{\examYes}{\examNo}
+  \examQuestionKItem{b}{George Washington}{\examNo}{\examNo}
+  \examQuestionKItem{c}{John F. Kennedy}{\examYes}{\examNo}
+\end{examKQuestion}
+{\footnotesize La selezione di cui sopra viene valutata con 2/3 di punteggio, poiché due risposte sono corrette e una risposta è stata lasciata in sospeso}
+
+\newpage
+
+\section*{Dichiarazione di confidenzialità}
+
+La qui presente documentazione d’esame va trattata con estrema
+confidenzialità. Nei confronti di iSAQB e. V., mi impegno dunque a
+trattare confidenzialmente le informazioni sul contenuto del
+questionario a mia disposizione per l'esame e a utilizzarle
+esclusivamente in relazione all'esame. Non cederò tali informazioni a
+terzi, non autorizzati da parte di iSAQB e.V., né consentirò
+l'accesso alle informazioni a terzi sotto altra forma, e avvierò tutte
+le misure idonee al fine di evitare un accesso di terzi a queste
+informazioni. L'obbligo di segretezza sussiste fino alla scadenza
+della validità del questionario d’esame. L'obbligo di segretezza non
+sussiste nella misura in cui il contenuto del questionario viene reso
+noto non per mia colpa oppure in modo diversamente illecito.
+
+Sono a conoscenza del fatto che, in caso di violazione, iSAQB
+e.V. potrà chiedermi un risarcimento danni. L'ammontare del possibile
+danno viene stimato da iSAQB e. V. ad almeno 10.000 EUR.
+
+\formline{\textwidth}{Nome e cognome}
+
+\formline{\textwidth}{Via}
+
+\formline{\textwidth}{CAP, località}
+
+\formline{\textwidth}{E-mail (si prega di scrivere chiaramente - l'autorità di certificazione la informerà del risultato dell'esame tramite e-mail)}
+
+\bigskip
+
+\formline{0.3\textwidth}{Luogo, data} \hfill \formline{0.6\textwidth}{Firma}
+
+
+\end{document}

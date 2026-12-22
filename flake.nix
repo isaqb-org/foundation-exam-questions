@@ -23,6 +23,7 @@
             environ
             roboto
             fontaxes # dependency of roboto
+            a4wide lastpage
             ;
         };
       in
@@ -117,17 +118,23 @@
             name = "exam-info";
             src = ./exam-info;
             buildInputs = [
+              tex
               pkgs.libreoffice
             ];
-            buildPhase = ''
-              soffice --headless --convert-to pdf:writer_pdf_Export --outdir . examination-rules-de.odt
-              soffice --headless --convert-to pdf:writer_pdf_Export --outdir . examination-rules-en.odt
-              soffice --headless --convert-to pdf:writer_pdf_Export --outdir . examination-rules-es.odt
-              soffice --headless --convert-to pdf:writer_pdf_Export --outdir . examination-rules-fr.odt
-              soffice --headless --convert-to pdf:writer_pdf_Export --outdir . examination-rules-it.odt
-              soffice --headless --convert-to pdf:writer_pdf_Export --outdir . examination-rules-pt.odt
-              soffice --headless --convert-to pdf:impress_pdf_Export --outdir . Examination-Guide-EN.odp
-            '';
+            buildPhase =
+              let
+                buildRules =
+                  lang:
+                  "pdflatex examination-rules-${lang} && pdflatex examination-rules-${lang} && pdflatex examination-rules-${lang}";
+              in
+              ''
+                ${buildRules "de"}
+                ${buildRules "en"}
+                ${buildRules "es"}
+                ${buildRules "it"}
+                ${buildRules "es"}
+                soffice --headless --convert-to pdf:impress_pdf_Export --outdir . Examination-Guide-EN.odp
+              '';
             installPhase = ''
               mkdir -p $out/pdf
               cp *.pdf $out/pdf

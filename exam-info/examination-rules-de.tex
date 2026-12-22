@@ -1,0 +1,311 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage{ngerman}
+
+\input{examination-rules-preamble}
+
+\fancyfoot[L]{© iSAQB e.V.}
+\fancyfoot[C]{Version 2020.2-DE (29. November 2021)}
+\fancyfoot[R]{Seite \thepage{} von \pageref{LastPage}}
+\fancyhead[R]{\includegraphics[width=2cm]{isaqb-logo-plain}}
+
+\begin{document}
+\pagestyle{fancy}
+
+\begin{titlepage}
+  \begin{center}
+   {\huge\bfseries Prüfungsregeln und Beispiele
+
+     iSAQB\registered{} Certified Professional for\\ Software Architecture\\[2ex]
+     
+     Foundation Level (CPSA-F\registered{})}
+
+  \bigskip
+  
+  {\large International Software Architecture Qualification Board e.V.}
+
+  \bigskip
+  \bigskip
+
+    \includegraphics[width=\textwidth]{isaqb-logo}
+  
+  \bigskip
+\end{center}
+
+\bigskip
+\bigskip
+
+{\large
+\begin{tabular}{ll}
+  Version:	&  2020.2-DE\\
+  Datum:	& 2021-11-29\\
+  Verteilung:	& öffentlich\\
+  Status:	& freigegeben
+\end{tabular}
+}
+
+\end{titlepage}
+
+\textbf{© (Copyright), International Software Architecture Qualification Board e.V. (iSAQB® e.V.) 2021}
+
+Grundsätzlich weisen wir darauf hin, dass die vorliegenden
+Prüfungsregeln urheberrechtlich ge"-schützt sind. Alle Rechte an diesen
+Copyrights stehen ausschließlich dem International Software
+Architecture Qualification Board e.V. (iSAQB® e.V.) zu.
+
+Die Abkürzung "`e.V."' ist Teil des offiziellen Namens des iSAQB und
+steht für "`eingetragener Verein"', der seinen Status als juristische
+Person nach deutschem Recht beschreibt. Der Einfachheit halber wird
+iSAQB e.V. im Folgenden ohne die Verwendung dieser Abkürzung als iSAQB
+bezeichnet.
+
+\section*{Prüfungsregeln}
+
+Die Prüfung besteht aus etwa 40 Multiple-Choice-Fragen. Zu deren
+Beantwortung stehen maximal 75 Minuten für Muttersprachler und 90
+Minuten für Nicht-Muttersprachler zur Verfügung (frühere Abgabe ist
+möglich).
+
+Je nach Schwierigkeit sind die Fragen 1--2 Punkte wert. Die jeweilig
+erreichbare Punktzahl pro Frage ist im Fragenkopf ersichtlich. Es gilt
+der Grundsatz: richtige Antworten geben Pluspunkte, falsche Antworten
+führen zu Punktabzug, jedoch nur bezogen auf die jeweilige Frage – es
+gibt keinen Vortrag negativer Punkte auf andere Fragen beziehungsweise
+das Gesamtergebnis. Die Details der Bewertung werden im Abschnitt
+„Arten von Fragen“ weiter unten erläutert.
+
+Zum Bestehen der Prüfung müssen 60 Prozent der für diesen
+Prüfungsbogen erreichbaren Punkte erreicht werden.
+
+Während der Prüfung sind keinerlei Hilfsmittel (wie Seminarunterlagen,
+Bücher, Telefon, etc.) zugelassen. Evtl. verwendetes Zusatzpapier zum
+offiziellen Prüfungsbogen oder Notizzettel müssen beim Verlassen im
+Raum verbleiben.
+
+Während der Prüfung darf der Raum nicht verlassen werden.
+
+\subsection*{Benachrichtigung über Ergebnisse und evtl. Wiederholungsprüfungen}
+
+Die Benachrichtigung über das Ergebnis der Prüfung, ebenso wie der Versand der Zertifikatsurkunde, erfolgt schriftlich durch die Zertifizierungsstelle an die Heimatadresse des Teilnehmers.
+
+Voraussetzung für den Versand der Zertifikatsurkunde ist der Zahlungseingang für die Prüfungsgebühr beim Zertifizierer.
+
+Die Prüfung kann ohne Wartezeiten und mehrmals wiederholt werden.
+
+\newpage
+\section*{Typen von Prüfungsfragen}
+
+Für das Ankreuzen korrekter Antworten bei Prüfungsfragen erhalten Sie
+Pluspunkte. Das Auslassen einer Frage oder Teile davon wird immer mit
+0 (null) Punkten, d.h. neutral, gewertet.
+
+\subsection*{A-Fragen, Einfachauswahl}
+
+Wählen Sie zu einer Frage aus der Liste von Antwortmöglichkeiten die
+eine korrekte Antwort aus. Sie erhalten die angegebene Punktzahl für
+das Ankreuzen der korrekten Antwort. Beim Ankreuzen mehrerer
+Alternativen oder einer falschen Alternative wird die Frage mit 0
+Punkten gewertet.
+
+\bigskip
+
+\solutionstrue
+
+\begin{examQuestionStem}{A}{2}{Punkte}
+  Welcher US-amerikanische Präsident wurde 1963
+  ermordet?
+\end{examQuestionStem}
+
+\examQuestionInstructions{A-Frage: Wählen Sie eine Antwort aus.}
+
+\begin{examAQuestion}
+\examQuestionAItem{a}{Abraham Lincoln}{\examNo}
+\examQuestionAItem{b}{Harry S. Truman}{\examNo}
+\examQuestionAItem{c}{John F.\ Kennedy}{\examYes}
+\end{examAQuestion}
+%
+{\footnotesize Die obige Auswahl wird mit 2 Punkten bewertet, da die korrekte Antwort
+angekreuzt ist.}
+
+\begin{examAQuestion}
+\examQuestionAItem{a}{Abraham Lincoln}{\examNo}
+\examQuestionAItem{b}{Harry S. Truman}{\examNo}
+\examQuestionAItem{c}{John F.\ Kennedy}{\examNo}
+\end{examAQuestion}
+%
+{\footnotesize Die obige Auswahl wird mit 0 Punkten bewertet, da keine Antwort
+angekreuzt ist.}
+
+\begin{examAQuestion}
+\examQuestionAItem{a}{Abraham Lincoln}{\examYes}
+\examQuestionAItem{b}{Harry S. Truman}{\examNo}
+\examQuestionAItem{c}{John F.\ Kennedy}{\examNo}
+\end{examAQuestion}
+%
+{\footnotesize Die obige Auswahl wird mit 0 Punkten bewertet, da eine nicht
+  korrekte Antwort angekreuzt ist.}
+
+
+\begin{examAQuestion}
+\examQuestionAItem{a}{Abraham Lincoln}{\examYes}
+\examQuestionAItem{b}{Harry S. Truman}{\examNo}
+\examQuestionAItem{c}{John F.\ Kennedy}{\examYes}
+\end{examAQuestion}
+%
+{\footnotesize Die obige Auswahl wird mit 0 Punkten bewertet, da mehr als eine
+  Antwort angekreuzt ist.}
+
+\newpage
+
+\subsection*{P-Fragen, Mehrfachauswahl}
+
+Wählen Sie zu einer Frage aus der Liste von Antwortmöglichkeiten die
+vorgegebene Anzahl von korrekten Antworten aus. Bei P-Fragen ist
+oftmals Ihre Einschätzung gefragt. Kreuzen Sie maximal so viele
+Antworten an, wie im Einleitungstext verlangt werden, zum Beispiel vier, wenn
+in der Angabe steht: „Wählen Sie die vier wichtigsten Themen, die
+...“.
+
+Sie erhalten für jede korrekte Antwort anteilig 1/n der Gesamtpunkte
+dieser Frage, bei drei korrekt gesetzten Kreuzen zum Beispiel 3/4 der
+Punkte. Für jedes falsch gesetzte Kreuz wird 1/n der Punkte
+abgezogen. Wird dadurch eine negative Gesamtwertung dieser Frage
+erreicht, so wird sie mit 0 Punkten gewertet. Ebenso wird die Frage
+mit 0 Punkten bewertet, wenn Sie mehr als die geforderte Anzahl von
+Kreuzen gesetzt haben.
+
+\bigskip
+
+  
+\begin{examQuestionStem}{P}{2}{Punkte}
+  Welche sind die zwei berühmtesten US-amerikanischen
+  Präsidenten?
+\end{examQuestionStem}
+
+\solutionstrue
+
+\examQuestionInstructions{P-Frage: Wählen Sie aus den folgenden vier
+  Antworten zwei am besten passende aus.}
+\begin{examPQuestion}
+\examQuestionPItem{a}{George Washington}{\examYes}
+\examQuestionPItem{b}{Martin van Buren}{\examNo}
+\examQuestionPItem{c}{Abraham Lincoln}{\examYes}
+\examQuestionPItem{d}{Calvin Coolidge}{\examNo}
+\end{examPQuestion}
+{\footnotesize Die obige Auswahl wird mit 2 Punkten bewertet, da beide
+  Antworten korrekt sind.}
+
+\begin{examPQuestion}
+\examQuestionPItem{a}{George Washington}{\examNo}
+\examQuestionPItem{b}{Martin van Buren}{\examNo}
+\examQuestionPItem{c}{Abraham Lincoln}{\examNo}
+\examQuestionPItem{d}{Calvin Coolidge}{\examNo}
+\end{examPQuestion}
+{\footnotesize Die obige Auswahl wird mit 0 Punkten bewertet, da keine
+  Antwort angekreuzt ist.}
+
+\begin{examPQuestion}
+\examQuestionPItem{a}{George Washington}{\examYes}
+\examQuestionPItem{b}{Martin van Buren}{\examNo}
+\examQuestionPItem{c}{Abraham Lincoln}{\examNo}
+\examQuestionPItem{d}{Calvin Coolidge}{\examYes}
+\end{examPQuestion}
+{\footnotesize Die obige Auswahl wird mit 0 Punkten bewertet, da eine
+  Antwort korrekt und eine Antwort nicht korrekt ist.}
+
+\begin{examPQuestion}
+\examQuestionPItem{a}{George Washington}{\examYes}
+\examQuestionPItem{b}{Martin van Buren}{\examYes}
+\examQuestionPItem{c}{Abraham Lincoln}{\examNo}
+\examQuestionPItem{d}{Calvin Coolidge}{\examYes}
+\end{examPQuestion}
+{\footnotesize Die obige Auswahl wird mit 0 Punkten bewertet, da mehr
+  als die geforderte Anzahl von Kreuzen gesetzt wurde.}
+
+\newpage
+
+\subsection*{K-Fragen, Klärungsfragen}
+
+Klären Sie zu einer Frage zu jeder Antwortmöglichkeit die korrekte
+Zuordnung zu den vorgegebenen zwei Möglichkeiten zum Beispiel „richtig“ oder
+"`falsch"', "`zutreffend"' oder "`nicht zutreffend"'. Sie erhalten für
+jedes korrekt gesetzte Kreuz anteilig 1/n der Punkte, bei drei
+Antwortmöglichkeiten zum Beispiel 1/3 der Punkte pro korrekter Antwort. Eine
+falsche Antwort führt zum Abzug von 1/n der Punkte. Wird dadurch eine
+negative Gesamtwertung dieser Frage erreicht, so wird sie mit 0
+Punkten gewertet.
+
+\bigskip
+
+\begin{examQuestionStem}{K}{1}{Punkt}
+  Welche US-amerikanischen Präsidenten wurden ermordet?
+\end{examQuestionStem}
+
+\examQuestionInstructions{K-Frage: Ordnen Sie alle Antworten zu.}
+
+  
+\begin{examKQuestion}
+  \examQuestionKHeader{ermordet}{nicht ermordet}
+  \examQuestionKItem{a}{Abraham Lincoln}{\examYes}{\examNo}
+  \examQuestionKItem{b}{George Washington}{\examNo}{\examNo}
+  \examQuestionKItem{c}{John F.\ Kennedy}{\examYes}{\examNo}
+\end{examKQuestion}
+{\footnotesize Die obige Auswahl wird mit 1 Punkt bewertet, da alle
+  drei Antworten korrekt sind.}
+
+\begin{examKQuestion}
+  \examQuestionKHeader{ermordet}{nicht ermordet}
+  \examQuestionKItem{a}{Abraham Lincoln}{\examNo}{\examNo}
+  \examQuestionKItem{b}{George Washington}{\examNo}{\examNo}
+  \examQuestionKItem{c}{John F.\ Kennedy}{\examNo}{\examNo}
+\end{examKQuestion}
+{\footnotesize Die obige Auswahl wird mit 0 Punkten bewertet, da keine
+  Antwort angekreuzt ist.}
+
+\begin{examKQuestion}
+  \examQuestionKHeader{ermordet}{nicht ermordet}
+  \examQuestionKItem{a}{Abraham Lincoln}{\examNo}{\examYes}
+  \examQuestionKItem{b}{George Washington}{\examNo}{\examYes}
+  \examQuestionKItem{c}{John F.\ Kennedy}{\examYes}{\examNo}
+\end{examKQuestion}
+{\footnotesize Die obige Auswahl wird mit 1/3 Punkt bewertet, da zwei
+  Antworten korrekt sind (gibt 2/3 Punkte) und eine Antwort nicht
+  korrekt ist (gibt 1/3 Punktabzug).}
+
+\newpage
+
+\section*{Vertraulichkeitserklärung}
+
+
+Die mir hier vorliegenden Prüfungsunterlagen sind streng vertraulich
+zu behandeln. Ich verpflichte mich hiermit gegenüber dem iSAQB e. V.,
+Informationen zum Inhalt der mir für die Prüfung vorliegenden
+Unterlagen vertraulich zu behandeln und nur im Zusammenhang mit der
+Prüfung zu verwenden. Ich werde diese Informationen weder an Dritte,
+die nicht vom iSAQB e.V.\ autorisiert sind, weitergeben, noch in
+anderer Form solchen Dritten zugänglich machen und alle angemessenen
+Vorkehrungen treffen, um einen Zugriff solcher Dritten auf diese
+Informationen zu vermeiden. Die Geheimhaltungsverpflichtung besteht
+solange diese Prüfungsunterlagen gültig sind. Die
+Geheimhaltungsverpflichtung besteht insoweit nicht, als die
+betreffenden Informationen ohne mein Verschulden oder auf sonst
+rechtswidrige Weise allgemein bekannt werden.
+
+Mir ist bekannt, dass der iSAQB e.V.\ mich bei Zuwiderhandlung zu
+Schadensersatz heranziehen kann. Die Höhe des möglichen Schadens wird
+vom iSAQB e. V. auf mindestens 10.000 EUR geschätzt.
+
+\formline{\textwidth}{Vorname und Nachname}
+
+\formline{\textwidth}{Straße}
+
+\formline{\textwidth}{PLZ Ort}
+
+\formline{\textwidth}{E-Mail (bitte deutlich schreiben~-- der Zertifizierer informiert Sie per E-Mail über Ihr Prüfungsergebnis)}
+
+\bigskip
+
+\formline{0.3\textwidth}{Ort, Datum} \hfill \formline{0.6\textwidth}{Unterschrift}
+
+
+\end{document}
